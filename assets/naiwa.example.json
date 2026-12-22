@@ -1,0 +1,61 @@
+{
+  "name": "金绿圣诞",
+  "default_color": "#FFD22D",
+  "background": "#FFFFFF",
+  "frames": [
+    {
+      "duration_ms": 450,
+      "paint": [
+        {"keys": ["A", "S", "D", "F", "K", "L", "Semicolon", "Quote"], "color": "#FFFFFF"}
+      ]
+    },
+    {
+      "duration_ms": 250,
+      "paint": [
+        {"keys": ["Q", "R", "A", "F", "I", "LBracket", "K", "Quote"], "color": "#00E65F"},
+        {"keys": ["W", "E", "S", "D", "O", "P", "L", "Semicolon"], "color": "#FFFFFF"}
+      ]
+    },
+    {
+      "duration_ms": 1150,
+      "paint": [
+        {"keys": ["2", "3", "4", "9", "0", "Minus", "Z", "X", "C", "Comma", "Period", "Slash", "Q", "R", "A", "F", "I", "LBracket", "K", "Quote"], "color": "#00E65F"},
+        {"keys": ["W", "E", "S", "D", "O", "P", "L", "Semicolon"], "color": "#000000"}
+      ]
+    },
+    {
+      "duration_ms": 200,
+      "paint": [
+        {"keys": ["Q", "R", "A", "F", "I", "LBracket", "K", "Quote"], "color": "#00E65F"},
+        {"keys": ["W", "E", "S", "D", "O", "P", "L", "Semicolon"], "color": "#FFFFFF"}
+      ]
+    },
+    {
+      "duration_ms": 900,
+      "paint": [
+        {"keys": ["2", "3", "4", "9", "0", "Minus", "Z", "X", "C", "Comma", "Period", "Slash", "Q", "R", "A", "F", "I", "LBracket", "K", "Quote"], "color": "#00E65F"},
+        {"keys": ["W", "E", "S", "D", "O", "P", "L", "Semicolon"], "color": "#000000"}
+      ]
+    },
+    {
+      "duration_ms": 200,
+      "paint": [
+        {"keys": ["Q", "R", "A", "F", "I", "LBracket", "K", "Quote"], "color": "#00E65F"},
+        {"keys": ["W", "E", "S", "D", "O", "P", "L", "Semicolon"], "color": "#FFFFFF"}
+      ]
+    },
+    {
+      "duration_ms": 500,
+      "paint": [
+        {"keys": ["2", "3", "4", "9", "0", "Minus", "Z", "X", "C", "Comma", "Period", "Slash", "Q", "R", "A", "F", "I", "LBracket", "K", "Quote"], "color": "#00E65F"},
+        {"keys": ["W", "E", "S", "D", "O", "P", "L", "Semicolon"], "color": "#000000"}
+      ]
+    },
+    {
+      "duration_ms": 350,
+      "paint": [
+        {"keys": ["A", "S", "D", "F", "K", "L", "Semicolon", "Quote"], "color": "#FFFFFF"}
+      ]
+    }
+  ]
+}
